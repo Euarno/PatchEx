@@ -1,0 +1,9 @@
+{
+  "IDAMetadataDescriptorVersion": 1,
+  "plugin": {
+    "name": "PatchEx",
+    "entryPoint": "patchex_entry.py",
+    "version": "1.1.0",
+    "description": "PatchEx - Assembly, byte, and code-cave patching for IDA"
+  }
+}
